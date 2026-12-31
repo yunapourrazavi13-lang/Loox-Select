@@ -1,0 +1,2 @@
+sku,name,brand_name,price_rial,volume_ml,gender,family,concentration,notes,description,stock,is_demo
+DEMO-CSV-001,Sample Citrus 01,LOOX Atelier,25000000,50,unisex,Citrus,Eau de Parfum,"Bergamot; Cedar","Fictional demo record",10,true
